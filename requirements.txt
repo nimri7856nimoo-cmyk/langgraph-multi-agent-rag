@@ -1,0 +1,17 @@
+langchain
+langgraph
+langchain-openai
+langchain-community
+langchain-qdrant
+qdrant-client
+sentence-transformers
+pypdf
+python-dotenv
+tiktoken
+pandas
+fastapi
+uvicorn
+pydantic
+openai
+requests
+duckduckgo-search
